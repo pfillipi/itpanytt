@@ -15,6 +15,9 @@
   },
   "author": "",
   "license": "MIT",
+  "engines": {
+    "node": "26.x"
+  },
   "dependencies": {
     "next": "^13.1.6",
     "pg": "^8.11.3",

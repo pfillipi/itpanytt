@@ -1,4 +1,4 @@
-# tabnyheter
+# IT på nytt
 
 Innhold rettet mot personer som jobber innen programvareutvikling og teknologi.
 
